@@ -244,6 +244,74 @@ export default function DashboardPage() {
                       Quickly add new expenses with our streamlined form interface
                     </p>
                   </motion.div>
+
+                  <motion.div
+                    variants={itemVariants}
+                    whileHover={{ y: -4 }}
+                    whileTap={{ scale: 0.98 }}
+                    onClick={() => router.push('/dashboard/upload')}
+                    style={{
+                      backgroundColor: 'white',
+                      padding: '2rem',
+                      borderRadius: '12px',
+                      boxShadow: '0 4px 12px rgba(0,0,0,0.05)',
+                      cursor: 'pointer',
+                      border: '1px solid rgba(0,0,0,0.05)',
+                      transition: 'all 0.3s ease'
+                    }}
+                  >
+                    <div style={{ fontSize: '2rem', marginBottom: '1rem' }}>📄</div>
+                    <h3 style={{ 
+                      margin: '0 0 0.5rem 0', 
+                      color: '#1a202c',
+                      fontSize: '1.25rem',
+                      fontWeight: '600'
+                    }}>
+                      Upload Receipt
+                    </h3>
+                    <p style={{ 
+                      margin: 0, 
+                      color: '#6c757d',
+                      fontSize: '0.95rem',
+                      lineHeight: '1.4'
+                    }}>
+                      Scan receipts with OCR to automatically extract expense details
+                    </p>
+                  </motion.div>
+
+                  <motion.div
+                    variants={itemVariants}
+                    whileHover={{ y: -4 }}
+                    whileTap={{ scale: 0.98 }}
+                    onClick={() => router.push('/dashboard/receipts')}
+                    style={{
+                      backgroundColor: 'white',
+                      padding: '2rem',
+                      borderRadius: '12px',
+                      boxShadow: '0 4px 12px rgba(0,0,0,0.05)',
+                      cursor: 'pointer',
+                      border: '1px solid rgba(0,0,0,0.05)',
+                      transition: 'all 0.3s ease'
+                    }}
+                  >
+                    <div style={{ fontSize: '2rem', marginBottom: '1rem' }}>🗂️</div>
+                    <h3 style={{ 
+                      margin: '0 0 0.5rem 0', 
+                      color: '#1a202c',
+                      fontSize: '1.25rem',
+                      fontWeight: '600'
+                    }}>
+                      Manage Receipts
+                    </h3>
+                    <p style={{ 
+                      margin: 0, 
+                      color: '#6c757d',
+                      fontSize: '0.95rem',
+                      lineHeight: '1.4'
+                    }}>
+                      View, manage and delete your uploaded receipt images
+                    </p>
+                  </motion.div>
                 </motion.div>
               </motion.div>
             )}

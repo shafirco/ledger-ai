@@ -22,6 +22,8 @@ app.add_middleware(
 app.include_router(auth.router)
 from app.api import expenses
 app.include_router(expenses.router)
+from app.api import receipts
+app.include_router(receipts.router)
 
 
 @app.get("/health")
